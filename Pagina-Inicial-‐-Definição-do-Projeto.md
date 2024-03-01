@@ -1,5 +1,5 @@
 ### Definição
-Nosso projeto se baseia em um software de análise de profissionais no mundo do futebol.
+Nosso projeto se baseia em um software de análise de profissionais(jogadores e técnicos) no mundo do futebol.
 
 ### Justificativa
 Escolhemos esse tipo de plataforma, pois se torna cada vez mais necessário buscar a melhor ligação entre as características dos jogadores e técnicos em relação as contratações esperadas pelos times. Isso se mostra evidente em fontes como, https://ge.globo.com/futebol/noticia/2012/10/o-desafio-de-contratar-como-os-clubes-se-viram-na-luta-por-atletas.html e https://emjogo.pt/blog/7-desafios-scouting-formacao/, sendo assim, a primeira fonte representa as dificuldades em scouting e evidencia as contratações cada vez mais inadequadas as expectativas dos clubes, devido, principalmente, a falta de ferramentas de análise por atletas, como também, a segunda mostra como a falta de informações sobre os atletas causa um impacto negativo no scouting por profissionais. 
