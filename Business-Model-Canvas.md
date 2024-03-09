@@ -1,1 +1,1 @@
-![image](https://github.com/joao-vitor12/Projeto-Software/assets/159142470/ee5e0dda-4c90-4aa5-b578-f2686fc87e91)
+![image](https://github.com/joao-vitor12/Projeto-Software/assets/159142470/add5e483-4251-4e76-b685-9225d17aeb27)
