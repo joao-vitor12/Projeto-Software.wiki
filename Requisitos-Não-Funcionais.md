@@ -5,3 +5,8 @@
  - RNF04 – O sistema possuí um banco de dados, com o uso do MySQL para o controle seguro dos dados dos usuários.
  - RNF05 – O sistema deve garantir o funcionamento em sistemas operacionais de telefones.
  - RNF06 – O sistema garante a proteção contra invasão a partir de leitura de CAPTCHA.
+ - RNF07 – O Clube tem até 3 dias para aceitar ou recusar a proposta.
+ - RNF08 – O Empresário tem até 3 dias para aceitar ou recusar a proposta.
+
+
+
