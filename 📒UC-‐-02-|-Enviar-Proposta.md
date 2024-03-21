@@ -18,7 +18,7 @@
 ## Fluxo Alternativo
 | Locatário | Sistema |
 | ------------- | ------------- |
-| 1 - O time requisita enviar proposta para o jogador de um time.. | 2 - O sistema verifica se time esta jogador esta a venda|
+| | 2 - O sistema verifica se time ofertado esta com o jogador esta a venda|
 |3-O time não envia a proposta.      | 4 - O sistema requisita que o time que o time envie uma outra proposta e volta para o passo 1 |
 
 
@@ -26,6 +26,6 @@
 | Locatário | Sistema |
 | ------------- | ------------- |
 | 3 - O time contratante envia informações da proposta.  | 4-O sistema notifica que a proposta foi recusada e solicita uma novo proposta|
-|4- O time contratante volta ao passo 3.      | |
+|5- O time contratante volta ao passo 3.      | |
 
 
