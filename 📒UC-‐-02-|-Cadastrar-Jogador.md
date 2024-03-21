@@ -10,7 +10,7 @@
 | Time| Sistema |
 | ------------- | ------------- |
 | 1 - O time requisita colocar a venda um jogador .  | 2 - O sistema solicita qual o jogador e as informações do jogador. |
-| 3 - O time escolhe o jogador insere as informações  .  | 2 - O sistema coloca o jogador a venda o jogador com as informações recebidas. |
+| 3 - O time escolhe o jogador insere as informações  .  | 4 - O sistema coloca o jogador a venda o jogador com as informações recebidas. |
 ## Fluxo Alternativo
 | Time | Sistema |
 | ------------- | ------------- |
