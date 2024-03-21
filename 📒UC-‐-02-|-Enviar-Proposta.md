@@ -10,6 +10,5 @@
 | Locatário | Sistema |
 | ------------- | ------------- |
 | 1 - O usuario requisita enviar proposta para o jogador.  | 2 - O verifica se time esta jogador esta a venda|
-|         | 2 - O sistema envia a proposta|
-|         | 3 - O sistema verifica se a proposta foi aceita|
-|4- O time é netificado da proposta aceita  | 5 - O sistema registra a venda|
+|3-O jogador envia as informações da proposta          | 2 - O sistema envia a proposta e verifica se a proposta foi aceita|
+||4- O time é notificado da proposta aceita  | 5 - O sistema registra a venda|
