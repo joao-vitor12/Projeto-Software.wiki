@@ -1,6 +1,6 @@
 |   | UC - 02 |
 | ------------- | ------------- |
-| Ator:  | Time  |
+| Ator:  | Time Contratante |
 | Caso de Uso:  | Enviar Proposta |
 | Descrição: | O Time envia uma proposta para um time. |
 | Pré-Condições: | O jogador deve estar registrado no app. |
@@ -9,9 +9,9 @@
 ## Fluxo Principal
 | Locatário | Sistema |
 | ------------- | ------------- |
-| 1 - O time requisita enviar proposta para o jogador de um time.  | 2 - O sistema verifica se time esta jogador esta a venda|
-|3-O time envia as informações da proposta          | 4 - O sistema envia a proposta e notifica se proposta foi aceita|
-|5- O time é notificado da proposta aceita  | 6 - O sistema registra o acordo|
+| 1 - O time contratante requisita enviar proposta para o jogador de um time ofertado.  | 2 - O sistema verifica se time ofertado esta com o jogador a venda|
+|3-O time contratante envia as informações da proposta  | 4 - O sistema envia a proposta e notifica se proposta foi aceita|
+|5- O time contratante é notificado da proposta aceita  | 6 - O sistema registra o acordo|
 
 
 
@@ -25,7 +25,7 @@
 ## Fluxo Alternativo
 | Locatário | Sistema |
 | ------------- | ------------- |
-| 3 - O time envia informações da proposta.  | 4-O sistema notifica que a proposta foi recusada e solicita uma novo proposta|
-|4- O time volta ao passo 3.      | |
+| 3 - O time contratante envia informações da proposta.  | 4-O sistema notifica que a proposta foi recusada e solicita uma novo proposta|
+|4- O time contratante volta ao passo 3.      | |
 
 
