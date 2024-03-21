@@ -1,6 +1,6 @@
 |   | UC - 02 |
 | ------------- | ------------- |
-| Ator:  |Time|
+| Ator:  |Time Ofertado| 
 | Caso de Uso:  | Colocar jogador para venda|
 | Descrição: | Colocolocar um jogador do time a venda |
 | Pré-Condições: | O jogador estar em um time ja cadastrado no app. |
