@@ -1,6 +1,6 @@
 |   | UC - 02 |
 | ------------- | ------------- |
-| Ator:  | Locatário  |
+| Ator:  | Time |
 | Caso de Uso:  | Analisar Jogador |
 | Descrição: | O time poderá navegar analisar os jogares do app. |
 | Pré-Condições: | O time possuir um cadastro no app. |
@@ -9,6 +9,6 @@
 ## Fluxo Principal
 | Locatário | Sistema |
 | ------------- | ------------- |
-| 1 - O time requisita ver informações de jogadores .  | 2 - O sistema requisita a liga e o clube que time o  quer ver. |
+| 1 - O time requisita ver informações de jogadores.  | 2 - O sistema requisita a liga e o clube que time o  quer ver. |
 | 3 - O time escolhe a liga e clube  .  | 4 - O sistema mostra os jogadores do clube  . |
 | 5 - O time seleciona o jogador  .  | 6 - O sistema mostra as informações do jogador  . |
