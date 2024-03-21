@@ -9,6 +9,23 @@
 ## Fluxo Principal
 | Locatário | Sistema |
 | ------------- | ------------- |
-| 1 - O usuario requisita enviar proposta para o jogador.  | 2 - O verifica se time esta jogador esta a venda|
-|3-O jogador envia as informações da proposta          | 4 - O sistema envia a proposta e notifica se proposta foi aceita|
+| 1 - O usuario requisita enviar proposta para o jogador.  | 2 - O sistema verifica se time esta jogador esta a venda|
+|3-O time envia as informações da proposta          | 4 - O sistema envia a proposta e notifica se proposta foi aceita|
 |5- O time é notificado da proposta aceita  | 6 - O sistema registra o acordo|
+
+
+
+## Fluxo Alternativo
+| Locatário | Sistema |
+| ------------- | ------------- |
+| 1 - O usuario requisita enviar proposta para o jogador.  | 2 - O sistema verifica se time esta jogador esta a venda|
+|3-O time não envia a proposta.      | 4 - O sistema requisita que o time que o time envie uma outra proposta |
+
+
+## Fluxo Alternativo
+| Locatário | Sistema |
+| ------------- | ------------- |
+| 3 - O time envia informações da proposta.  | 4-O sistema notifica que a proposta foi recusada e solicita uma novo proposta|
+|4- O time volta ao passo 3.      | |
+
+
