@@ -15,6 +15,5 @@
 ## Fluxo Alternativo
 | Time | Sistema |
 | ------------- | ------------- |
-
-| 3 - O time recusa a prposta .  | 4 - O sistema notifica quem fez a proposta e o time volta para o passo 1 . |
+| 3 - O time recusa a proposta .  | 4 - O sistema notifica quem fez a proposta e o time volta para o passo 1 . |
  
