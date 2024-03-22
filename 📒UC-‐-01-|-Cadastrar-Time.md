@@ -1,10 +1,10 @@
 |   | UC - 01 |
 | ------------- | ------------- |
-| Ator:  | Time contratente / Time Ofertado |
+| Ator:  | Time Ofertante / Time Ofertado |
 | Caso de Uso:  | Cadastrar Time |
-| Descrição: | O time cadastrar seus jogadores no app |
-| Pré-Condições: | O possuir um time em alguma liga aceita no site |
-| Pós-Condições: | O time ofertado terá seu time registrado.  | 
+| Descrição: | Realizar cadastro do time no aplicativo.  |
+| Pré-Condições: | Possuir um time registrado na FIFA. |
+| Pós-Condições: | O time será registrado no aplicativo. | 
 
 ## Fluxo Principal
 | Time | Sistema |
