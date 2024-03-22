@@ -1,31 +1,30 @@
 |   | UC - 04 |
 | ------------- | ------------- |
-| Ator:  | Time Contratante |
+| Ator:  | Time Ofertante |
 | Caso de Uso:  | Enviar Proposta |
-| Descrição: | O Time envia uma proposta para um time. |
-| Pré-Condições: | O jogador deve estar registrado no app. |
+| Descrição: | O Time envia uma proposta por um jogador para outro time. |
+| Pré-Condições: | O jogador deve ser registrado no time ofertado. |
 | Pós-Condições: | A proposta será enviada. |
 
 ## Fluxo Principal
-| Locatário | Sistema |
+| Time Ofertante| Sistema |
 | ------------- | ------------- |
-| 1 - O time contratante requisita enviar proposta para o jogador de um time ofertado.  | 2 - O sistema verifica se time ofertado esta com o jogador a venda|
-|3-O time contratante envia as informações da proposta  | 4 - O sistema envia a proposta e notifica se proposta foi aceita|
-|5- O time contratante é notificado da proposta aceita  | 6 - O sistema registra o acordo|
+| 1 - O time ofertante requisita enviar proposta para o jogador de um time ofertado.  | 2 - O sistema verifica a situação do jogador. |
+|3 - O time ofertante envia as informações da proposta  | 4 - O sistema envia a proposta para o outro time e notifica se proposta foi aceita. |
+|5- O time ofertante é notificado da proposta aceita.  | 6 - O sistema altera os dados no sistema. |
 
 
 
 ## Fluxo Alternativo
-| Locatário | Sistema |
+| Time Ofertante | Sistema |
 | ------------- | ------------- |
-| | 2 - O sistema verifica se time ofertado esta com o jogador esta a venda|
-|3-O time não envia a proposta.      | 4 - O sistema requisita que o time que o time envie uma outra proposta e volta para o passo 1 |
+| 2 - O sistema verifica que o jogador está com situação irregular para venda. | 3 - O time retorna para o passo 1.| 
 
 
 ## Fluxo Alternativo
-| Locatário | Sistema |
+| Time Ofertante | Sistema |
 | ------------- | ------------- |
-| 3 - O time contratante envia informações da proposta.  | 4-O sistema notifica que a proposta foi recusada e solicita uma novo proposta|
-|5- O time contratante volta ao passo 3.      | |
+| 3 - O time ofertante envia as informações da proposta.  | 4 - O sistema notifica que a proposta foi recusada e solicita uma novo proposta|
+|5 - O time contratante volta ao passo 3.| 
 
 
