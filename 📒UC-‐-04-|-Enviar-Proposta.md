@@ -2,7 +2,7 @@
 | ------------- | ------------- |
 | Ator:  | Time Ofertante |
 | Caso de Uso:  | Enviar Proposta |
-| Descrição: | O Time envia uma proposta por um jogador para outro time. |
+| Descrição: | O time envia uma proposta por um jogador para outro time. |
 | Pré-Condições: | O jogador deve ser registrado no time ofertado. |
 | Pós-Condições: | A proposta será enviada. |
 
