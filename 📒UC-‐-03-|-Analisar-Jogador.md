@@ -1,6 +1,6 @@
-|   | UC - 02 |
+|   | UC - 03 |
 | ------------- | ------------- |
-| Ator:  | Time |
+| Ator:  | Time Ofertante |
 | Caso de Uso:  | Analisar Jogador |
 | Descrição: | O time consegue analisar os jogares dos times no app. |
 | Pré-Condições: | Haver outros times cadastrados no app. |
