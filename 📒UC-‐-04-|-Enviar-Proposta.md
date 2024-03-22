@@ -1,4 +1,4 @@
-|   | UC - 02 |
+|   | UC - 04 |
 | ------------- | ------------- |
 | Ator:  | Time Contratante |
 | Caso de Uso:  | Enviar Proposta |
