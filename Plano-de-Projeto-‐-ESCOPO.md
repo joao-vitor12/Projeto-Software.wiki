@@ -38,3 +38,9 @@ Como time ofertado, eu posso receber proposta por jogadores a venda.
 * O time ofertado recebendo uma proposta conseguirá visualizar os detalhes da oferta e terá como opção, aceitar ou recusar a proposta.
 ***
 ## Backlog do Produto
+| ID  | Descrição de Histórias              | Funcionalidade          |
+| --- | ----------------------- | ----------------------- |
+| H1  | Como time contratante ou time ofertado, eu gostaria de ter meu cadastro no sistema para conseguir realizar as atividades oferecidas pela plataforma.     | Cadastrar time |
+| H2  | Como time ofertado, eu gostaria de colocar meu jogador a venda para realizar futuras negociações com o time contratante.  | Colocar jogador a venda |
+| H3  | Como time contratante, eu gostaria de poder fazer uma análise completa de um jogador, podendo ver dados estatísticos e analíticos em relação as características dele para evitar contratações errôneas. | Analisar jogador |
+| H4  | Como time contratante, eu gostaria de enviar proposta por um jogador de um time ofertado para que eu possa dar meu passo inicial para uma futura compra | Enviar proposta |
