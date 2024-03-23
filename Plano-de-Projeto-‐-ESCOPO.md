@@ -15,3 +15,26 @@ Como time contratante, eu posso enviar uma proposta para outro time que possuí 
 
 ### H5:
 Como time ofertado, eu posso receber proposta por jogadores a venda.
+***
+## Critérios de Aceite da História
+### H1:
+* O time não pode realizar cadastro se não houver vínculo na FIFA.
+* O sistema registrando o time colocará todos os dados analíticos e estatísticos dos seus jogadores.
+* O sistema deve indicar a invalidade das informações para o time caso os dados preenchidos não forem encontrados.
+### H2:
+* O time ofertado consegue colocar apenas jogadores que estejam registrados na suas informações de cadastro.
+* O sistema colocando o jogador a venda deve mudar o status desse jogador para disponível e inserir suas informações para contratação.
+### H3:
+* O sistema deve mostrar dados válidos dos jogadores para a análise do time contratante.
+* O sistema deve mostrar uma lista de jogadores a partir dos filtros realizados pelo time contratante em relação as características dos jogadores.
+* O sistema deve mostrar jogadores de times que possuem registro na plataforma.
+* O time selecionando um jogador específico para análise, consegue visualizar dados analíticos do jogador.
+### H4:
+* O time contratante enviando uma proposta para um jogador que não esta a venda, será notificado pelo sistema.
+* O time contratante enviando uma proposta para um jogador a venda, terá sua oferta enviada para o time ofertado e notificado em caso de aceite ou recusa da proposta.
+### H5:
+* O time ofertado para receber proposta, precisa possuir um ou mais jogadores a venda.
+* O time ofertado ao receber uma proposta, deve ser notificado pelo sistema.
+* O time ofertado recebendo uma proposta conseguirá visualizar os detalhes da oferta e terá como opção, aceitar ou recusar a proposta.
+***
+## Backlog do Produto
