@@ -2,19 +2,19 @@
 ***
 ## Requisitos do Usuário por Modelo História
 ### H1:
-Como time contratante ou time ofertado, eu posso realizar meu cadastro no aplicativo através das minhas informações e dos meus jogadores.
+Como time contratante ou time ofertado, eu posso realizar meu cadastro no aplicativo através das minhas informações e dos meus jogadores para possuir meu time registrado na plataforma.
 
 ### H2:
-Como time ofertado, eu posso colocar meu jogador a venda.
+Como time ofertado, eu posso colocar meu jogador a venda para realizar futuras negociações.
 
 ### H3:
-Como time contratante, eu posso realizar análise de jogadores.
+Como time contratante, eu posso realizar análise de jogadores para encontrar um jogador ideal para o meu time.
 
 ### H4:
-Como time contratante, eu posso enviar uma proposta para outro time que possuí um jogador registrado como a venda.
+Como time contratante, eu posso enviar uma proposta para outro time que possuí um jogador registrado como a venda para tentar comprar o jogador desejado.
 
 ### H5:
-Como time ofertado, eu posso receber proposta por jogadores a venda.
+Como time ofertado, eu posso receber proposta por jogadores a venda para atingir minha vontade de vender esses jogadores que coloquei a venda, tendo a opção de aceitar ou recusar a proposta.
 ***
 ## Critérios de Aceite da História
 ### H1:
