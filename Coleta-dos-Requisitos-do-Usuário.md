@@ -10,3 +10,5 @@ Como time contratante, eu posso realizar análise de jogadores.
 ### H4:
 Como time contratante, eu posso enviar uma proposta para outro time que possuí um jogador registrado como a venda.
 
+### H5:
+Como time ofertado, eu posso receber proposta por jogadores a venda.
