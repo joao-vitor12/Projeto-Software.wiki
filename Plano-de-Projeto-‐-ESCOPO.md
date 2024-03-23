@@ -45,3 +45,11 @@ Como time ofertado, eu posso receber proposta por jogadores a venda.
 | H3  | Como time contratante, eu gostaria de poder fazer uma análise completa de um jogador, podendo ver dados estatísticos e analíticos em relação as características dele para evitar contratações errôneas. | Analisar jogador |
 | H4  | Como time contratante, eu gostaria de enviar proposta por um jogador de um time ofertado para que eu possa dar meu passo inicial para uma futura compra. | Enviar proposta |
 | H5  | Como time ofertado, eu gostaria de receber proposta por um jogador colocado a venda por mim para que eu possa atingir meu desejo de vender esse jogador de acordo com minhas vontades de forma que eu consiga analisar a proposta, e recusar ou aceitar. | Receber proposta |
+***
+| ID  | Funcionalidades  | Prioridade  |
+| --- | ----------------------- | ----------------------- |
+| 1  | Cadastrar time     | Muito Alta |
+| 2  | Colocar jogador a venda   | Alta |
+| 3  | Analisar jogador | Média |
+| 4  | Enviar proposta | Alta |
+| 5  | Receber proposta | Alta |
