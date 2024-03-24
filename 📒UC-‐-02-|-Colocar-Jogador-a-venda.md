@@ -7,7 +7,7 @@
 | Pós-Condições: | O time terá seu jogador posto a venda na plataforma. |
 
 ## Fluxo Principal
-| Time| Sistema |
+| Time Ofertado | Sistema |
 | ------------- | ------------- |
 | 1 - O time requisita colocar a venda um jogador.  | 2 - O sistema solicita as informações do jogador. |
 | 3 - O time insere as informações do jogador.  | 4 - O sistema coloca o jogador a venda. |
