@@ -18,8 +18,8 @@
 ## Fluxo Alternativo
 | Time Ofertante | Sistema |
 | ------------- | ------------- |
-| 2 - O sistema verifica que o jogador está com situação irregular para venda. | 3 - O time contratante retorna para o passo 1.| 
-
+| 1 - O time contratante requisita enviar proposta para o jogador de um time ofertado. | 2 - O sistema verifica que o jogador está com situação irregular para venda.| 
+| 3 - O time contratante retorna para o passo 1. | |
 
 ## Fluxo Alternativo
 | Time Ofertante | Sistema |
