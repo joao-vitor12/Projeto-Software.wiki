@@ -1,14 +1,11 @@
-# Realizar proposta
+# Negociar Jogador
+![image](https://github.com/joao-vitor12/Projeto-Software/assets/126192314/db7840f3-206c-4dbe-bdd5-388799341397)
 
-![image](https://github.com/joao-vitor12/Projeto-Software/assets/159142470/01ab51a3-08d6-4afa-ada6-b55b2d2da83b)
-# Analisar jogador
+# Analisar Jogador
+![image](https://github.com/joao-vitor12/Projeto-Software/assets/126192314/d9f4b429-505c-46dd-bd59-7e51e1c21e6d)
 
-![image](https://github.com/joao-vitor12/Projeto-Software/assets/159142470/7b54e8b8-3b19-41af-bfbc-20b5a93bc0a8)
-# Cadastrar venda
+# Cadastrar Time
+![image](https://github.com/joao-vitor12/Projeto-Software/assets/126192314/7ae85848-ba53-4296-bd74-2acedaf040f5)
 
-![image](https://github.com/joao-vitor12/Projeto-Software/assets/159142470/eabb4416-221d-42e2-acda-1ba5c91f83de)
-# Cadastro Time
-
-![image](https://github.com/joao-vitor12/Projeto-Software/assets/159142470/341e18ed-8270-4500-a355-3d843696f805)
-
-
+# Colocar Jogador a Venda
+![image](https://github.com/joao-vitor12/Projeto-Software/assets/126192314/54c76f84-32ca-465f-852c-5e6bb7e93e79)
