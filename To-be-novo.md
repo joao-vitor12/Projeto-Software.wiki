@@ -8,5 +8,4 @@
 ![image](https://github.com/joao-vitor12/Projeto-Software/assets/126192314/43a97625-64af-4b3f-b9aa-2fb0eb102b48)
 
 # Colocar Jogador a Venda
-
 ![image](https://github.com/joao-vitor12/Projeto-Software/assets/126192314/a11de3e4-ee57-43b3-adbc-5c2c11649d72)
