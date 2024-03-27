@@ -15,22 +15,23 @@
 | Requisitar informações da venda |    |   O sistema solicita as informações de venda desejada pelo time    |     |
 | Informar dados da venda |   |       | O time ofertado preenche um formulário com as informações de venda do jogador  |
 | Habilitar jogador para venda | Informações de venda do jogador |   O sistema coloca o jogador como a venda   | Dados alterados do jogador |
+
 ## Negociar jogador
 | Nome da Tarefa        | Dados de Entrada              | Sequência de Atividades                                        | Dados de Saída                               |
 |-----------------------|-------------------------------|----------------------------------------------------------------|----------------------------------------------| 
-| Enviar proposta pelo jogador | Jogador selecionado para compra |       |   Dados da proposta     |
-| Verificar situação do jogador | Jogador selecionado para compra  |             | Situação do jogador |
-| Receber proposta |  Dados da proposta  |            |  Resposta pela proposta   |
-| Notificar recusa | Proposta recusada  |       |  |
-| Aceitar compra | Proposta aceita |      |  |
-| Notificar compra | Aviso de proposta aceita |      |  |
-| Alterar dados no sistema | Dados do jogador negociado |      | Informações do jogador alterada |
-| Finalizar processo | Aviso de processo finalizado |      |  |
+| Enviar proposta pelo jogador | Jogador selecionado para compra |  O time contratante seleciona um jogador para enviar uma proposta     |   Dados da proposta     |
+| Verificar situação do jogador | Jogador selecionado para compra  | O sistema verifica as condições daquele jogador para venda  | Situação do jogador |
+| Receber proposta |  Dados da proposta  |  O time ofertado recebe notificação da proposta recebida com as informações dela. E após análise, da uma resposta.  |  Resposta pela proposta   |
+| Notificar recusa | Resposta da proposta |   O sistema notifica o time contratante que a proposta foi recusada    | Proposta recusada |
+| Aceitar compra | Resposta da proposta |   O time ofertado aceita a proposta   | Proposta aceita |
+| Notificar compra | Proposta aceita |  O sistema notifica o time contratante que a proposta foi aceita   | Aviso de proposta aceita |
+| Alterar dados no sistema | Dados do jogador negociado |  O sistema altera as informações do jogador    | Informações do jogador alterada |
+| Finalizar processo | Aviso de processo finalizado |  O time contratante apenas seleciona a opção "Finalizar Compra" para voltar à pagina inicial  |  |
 
 ## Analisar Jogador
 | Nome da Tarefa        | Dados de Entrada              | Sequência de Atividades                                        | Dados de Saída                               |
 |-----------------------|-------------------------------|----------------------------------------------------------------|----------------------------------------------| 
-| Ver jogadores |  |       | Solicitação para ver jogadores |
+| Ver jogadores |  | O time contratante       | Solicitação para ver jogadores |
 | Mostrar jogadores | Solicitação para ver jogadores  |             | Lista de jogadores |
 | Filtrar por característica de jogador |  Lista de jogadores  |            |  Solicitação para ver jogadores por filtro  |
 | Mostrar jogadores por filtro | Solicitação para ver jogadores por filtro  |       | Lista de jogadores por filtro |
