@@ -1,11 +1,11 @@
 ## Cadastrar Time
 | Nome da Tarefa        | Dados de Entrada              | Sequência de Atividades                                        | Dados de Saída                               |
 |-----------------------|-------------------------------|----------------------------------------------------------------|----------------------------------------------|
-| Cadastrar Time        | Informações do time           | Requisitar registro do time \| Informar dados \| Verificar dados \| Inserir estatísticas do time | Time registrado no aplicativo                |
-| Colocar Jogador à Venda | Informações de venda do jogador | Requisitar colocação do jogador à venda \| Solicitar informações da venda \| Inserir informações \| Finalizar o processo | O jogador será colocado à venda              |
-| Enviar Proposta       | Dados da proposta             | Enviar uma proposta \| Verificar se o jogador está apto \| Verificar se a proposta é aceitável | Proposta aceita ou Proposta não aceita     |
-| Receber Proposta      | Informações da proposta       | Receber proposta \| Aceitar Proposta                           | Proposta será aceita ou recusada            |
-| Analisar Jogador     | Nome e time do jogador        | Escolher liga e time \| Selecionar jogador \| Mostrar detalhes | Estatísticas do jogador serão mostradas    |
+| Informar dados do time e jogadores | Dados referentes ao time e jogadores  | Requisitar registro do time \| Informar dados \| Verificar dados \| Inserir estatísticas do time |        |
+| Analisar dados |  | Requisitar colocação do jogador à venda \| Solicitar informações da venda \| Inserir informações \| Finalizar o processo | Resposta do sistema da verificação dos dados |
+| Buscar dados dos jogadores e time       |    | Enviar uma proposta \| Verificar se o jogador está apto \| Verificar se a proposta é aceitável | Dados coletados dos jogadores e time    |
+| Armazenar dados no banco de dados      | Informações estatísticas e analíticas dos jogadores      | Receber proposta \| Aceitar Proposta                           |  |
+| Finalizar cadastro | Notificação de cadastro com sucesso | Escolher liga e time \| Selecionar jogador \| Mostrar detalhes |   |
 
 ## Colocar Jogador a Venda
 
