@@ -10,11 +10,11 @@
 ## Colocar Jogador a Venda
 | Nome da Tarefa        | Dados de Entrada              | Sequência de Atividades                                        | Dados de Saída                               |
 |-----------------------|-------------------------------|----------------------------------------------------------------|----------------------------------------------|
-| Selecionar jogador para venda | Lista de jogadores do time  |       |        |
-| Analisar dados | Jogador selecionado para venda  |             | Informações do jogador |
-| Requisitar informações da venda |    |            |     |
-| Informar dados da venda |   |       | Dados de venda do jogador |
-| Habilitar jogador para venda | Informações de venda do jogador |      |  |
+| Selecionar jogador para venda | Lista de jogadores do time  |   O time ofertado seleciona um jogador e clica na opção "Colocar A Venda"  |   Jogador selecionado para venda    |
+| Analisar dados | Jogador selecionado para venda  |   O sistema analisa as informações do jogador   |  |
+| Requisitar informações da venda |    |   O sistema solicita as informações de venda desejada pelo time    |     |
+| Informar dados da venda |   |       | O time ofertado preenche um formulário com as informações de venda do jogador  |
+| Habilitar jogador para venda | Informações de venda do jogador |   O sistema coloca o jogador como a venda   | Dados alterados do jogador |
 ## Negociar jogador
 | Nome da Tarefa        | Dados de Entrada              | Sequência de Atividades                                        | Dados de Saída                               |
 |-----------------------|-------------------------------|----------------------------------------------------------------|----------------------------------------------| 
