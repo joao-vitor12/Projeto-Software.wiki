@@ -8,9 +8,32 @@
 | Finalizar cadastro | Notificação de cadastro com sucesso |      |   |
 
 ## Colocar Jogador a Venda
-
-## Enviar Proposta 
-
-## Receber Proposta
+| Nome da Tarefa        | Dados de Entrada              | Sequência de Atividades                                        | Dados de Saída                               |
+|-----------------------|-------------------------------|----------------------------------------------------------------|----------------------------------------------|
+| Selecionar jogador para venda | Lista de jogadores do time  |       |        |
+| Analisar dados | Jogador selecionado para venda  |             | Informações do jogador |
+| Requisitar informações da venda |    |            |     |
+| Informar dados da venda |   |       | Dados de venda do jogador |
+| Habilitar jogador para venda | Informações de venda do jogador |      |  |
+## Negociar jogador
+| Nome da Tarefa        | Dados de Entrada              | Sequência de Atividades                                        | Dados de Saída                               |
+|-----------------------|-------------------------------|----------------------------------------------------------------|----------------------------------------------| 
+| Enviar proposta pelo jogador | Jogador selecionado para compra |       |   Dados da proposta     |
+| Verificar situação do jogador | Jogador selecionado para compra  |             | Situação do jogador |
+| Receber proposta |  Dados da proposta  |            |  Resposta pela proposta   |
+| Notificar recusa | Proposta recusada  |       |  |
+| Aceitar compra | Proposta aceita |      |  |
+| Notificar compra | Aviso de proposta aceita |      |  |
+| Alterar dados no sistema | Dados do jogador negociado |      | Informações do jogador alterada |
+| Finalizar processo | Aviso de processo finalizado |      |  |
 
 ## Analisar Jogador
+| Nome da Tarefa        | Dados de Entrada              | Sequência de Atividades                                        | Dados de Saída                               |
+|-----------------------|-------------------------------|----------------------------------------------------------------|----------------------------------------------| 
+| Ver jogadores |  |       | Solicitação para ver jogadores |
+| Mostrar jogadores | Solicitação para ver jogadores  |             | Lista de jogadores |
+| Filtrar por característica de jogador |  Lista de jogadores  |            |  Solicitação para ver jogadores por filtro  |
+| Mostrar jogadores por filtro | Solicitação para ver jogadores por filtro  |       | Lista de jogadores por filtro |
+| Selecionar jogador | Lista de jogadores por filtro |      | Jogador selecionado |
+| Mostrar informações detalhadas | Jogador selecionado |      | Informações detalhadas do jogador |
+| Concluir análise | Informações detalhadas do jogador |      |  |
