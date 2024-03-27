@@ -31,10 +31,10 @@
 ## Analisar Jogador
 | Nome da Tarefa        | Dados de Entrada              | Sequência de Atividades                                        | Dados de Saída                               |
 |-----------------------|-------------------------------|----------------------------------------------------------------|----------------------------------------------| 
-| Ver jogadores |  | O time contratante       | Solicitação para ver jogadores |
-| Mostrar jogadores | Solicitação para ver jogadores  |             | Lista de jogadores |
-| Filtrar por característica de jogador |  Lista de jogadores  |            |  Solicitação para ver jogadores por filtro  |
-| Mostrar jogadores por filtro | Solicitação para ver jogadores por filtro  |       | Lista de jogadores por filtro |
-| Selecionar jogador | Lista de jogadores por filtro |      | Jogador selecionado |
-| Mostrar informações detalhadas | Jogador selecionado |      | Informações detalhadas do jogador |
-| Concluir análise | Informações detalhadas do jogador |      |  |
+| Ver jogadores |  | O time contratante seleciona a opção "Ver jogadores" | Solicitação para ver jogadores |
+| Mostrar jogadores | Solicitação para ver jogadores  |  O sistema mostra lista com todos os jogadores    | Lista de jogadores |
+| Filtrar por característica de jogador |  Lista de jogadores  |  O time contratante nas opções de filtro, filtra jogadores por suas características    |  Solicitação para ver jogadores por filtro  |
+| Mostrar jogadores por filtro | Solicitação para ver jogadores por filtro  |   O sistema mostra os jogadores de acordo com os filtros selecionados pelo time contratante    | Lista de jogadores por filtro |
+| Selecionar jogador | Lista de jogadores por filtro |  O time contratante escolhe um jogador para ver informações detalhadas dele  | Jogador selecionado |
+| Mostrar informações detalhadas | Jogador selecionado |  O sistema mostra o jogador com suas informações analíticas detalhadas    | Informações detalhadas do jogador |
+| Concluir análise | Informações detalhadas do jogador |  O time analisa e conclui sua análise    |  |
