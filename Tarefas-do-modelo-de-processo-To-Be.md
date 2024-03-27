@@ -1,11 +1,11 @@
 ## Cadastrar Time
 | Nome da Tarefa        | Dados de Entrada              | Sequência de Atividades                                        | Dados de Saída                               |
 |-----------------------|-------------------------------|----------------------------------------------------------------|----------------------------------------------|
-| Informar dados do time e jogadores| Dados referentes ao time e jogadores  |       |        |
-| Analisar dados|  |             | Resposta do sistema da verificação dos dados |
-| Buscar dados dos jogadores e time|    |            | Dados coletados dos jogadores e time    |
-| Armazenar dados no banco de dados| Informações estatísticas e analíticas dos jogadores|       |  |
-| Finalizar cadastro | Notificação de cadastro com sucesso |      |   |
+| Informar dados do time e jogadores|   |  O time selecionar a opção de realizar cadastro e preencher um formulário referente à suas informações e dos seus jogadores  |   Dados do time e jogadores   |
+| Analisar dados| Dados do time e jogadores | O sistema analisa os dados preenchidos pelo time | Resposta do sistema da verificação dos dados |
+| Buscar dados dos jogadores e time |    | O sistema coleta os dados dos jogadores e do time      | Dados coletados dos jogadores e time    |
+| Armazenar dados no banco de dados| Informações estatísticas e analíticas dos jogadores|  O sistema armazena os dados do time, como também, as informações estatísticas e analíticas dos jogadores |  |
+| Finalizar cadastro | Notificação de cadastro com sucesso |  O time apenas seleciona a opção "Finalizar Cadastro" para voltar à pagina inicial |   |
 
 ## Colocar Jogador a Venda
 | Nome da Tarefa        | Dados de Entrada              | Sequência de Atividades                                        | Dados de Saída                               |
