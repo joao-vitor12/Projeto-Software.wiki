@@ -53,4 +53,55 @@ Informar dados da venda
 
 Habilitar jogador para venda
 
+## 2. Identificação das operações candidatas a serviços a partir da análise dos fluxos dos casos de uso
+### Cadastrar time
+Obter informações do time
+
+Verificar as informações e concluir cadastro do time
+
+### Colocar jogador a venda
+Solicitar informações do jogador
+
+Colocar jogador a venda
+
+### Analisar jogador
+Mostrar lista de jogadores
+
+Mostrar lista filtrada de jogadores
+
+Mostrar informações estatísticas e analíticas do jogador selecionado
+
+### Enviar proposta
+Fluxo Principal:
+
+Verificar a situação do jogador
+
+Enviar proposta para time 
+
+Verificar resposta pela proposta
+
+Alterar dados no sistema
+
+Fluxo Alternativo:
+
+Verificar irregularidade na venda
+
+
+Notificar que a proposta foi recusada
+
+Solicitar nova proposta
+
+### Receber proposta
+Fluxo Principal:
+Notificar envio de proposta
+
+Notificar que a proposta foi aceita 
+
+Alterar dados no sistema
+
+
+Fluxo Alternativo:
+Notificar que a proposta foi recusada
+
+
 
