@@ -1,13 +1,20 @@
 ## 1. Identificação de operações candidatas a serviços a partir do modelo de processo To Be
 
 ### Negociar Jogador
-Enviar proposta pelo jogador 
+Enviar proposta pelo jogador
+ 
 Verificar situação do jogador 
+
 Receber proposta 
+
 Notificar recusa 
+
 Aceitar compra 
+
 Notificar compra
+
 Alterar dados no sistema 
+
 Finalizar processo
 
 ### Analisar Jogador
