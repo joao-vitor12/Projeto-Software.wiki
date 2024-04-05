@@ -38,7 +38,9 @@ Habilitar jogador para venda
 
 Obter informações do time
 
-Verificar as informações e realizar cadastro do time
+Verificar as informações 
+
+Realizar cadastro do time
 
 ### Colocar jogador a venda
 
@@ -95,5 +97,7 @@ Buscar dados dos jogadores e times
 
 Armazenar dados no banco de dados
 
-Verificar as informações e concluir cadastro do time
+Verificar as informações 
+
+Realizar cadastro do time
 
