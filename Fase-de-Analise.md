@@ -97,6 +97,5 @@ Buscar dados dos jogadores e times
 
 Armazenar dados no banco de dados
 
-Verificar as informações 
 
 
