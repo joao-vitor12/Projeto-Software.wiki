@@ -90,24 +90,34 @@ Notificar que a proposta foi recusada
 
 ## 3. Análise das operações candidatas do modelo To Be, dos fluxos dos casos de uso e definição das operações candidatas a serviço do projeto.
 
-### Cadastrar time
 Analisar dados
 
 Buscar dados dos jogadores e times
 
 Armazenar dados no banco de dados
 
-### Colocar jogador a venda
 Requisitar informações da venda
 
 Habilitar jogador para venda
 
-### Analisar Jogador
 Mostrar jogadores
 
 Mostrar jogadores por filtro
 
 Mostrar informações detalhadas
+-----------
+Verificar situação do jogador 
+
+Enviar proposta para time 
+
+Notificar recusa 
+
+Solicitar nova proposta
+
+Notificar compra
+
+Alterar dados no sistema 
+---------
 
 
 
