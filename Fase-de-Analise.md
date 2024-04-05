@@ -97,5 +97,18 @@ Buscar dados dos jogadores e times
 
 Armazenar dados no banco de dados
 
+### Colocar jogador a venda
+Requisitar informações da venda
+
+Habilitar jogador para venda
+
+### Analisar Jogador
+Mostrar jogadores
+
+Mostrar jogadores por filtro
+
+Mostrar informações detalhadas
+
+
 
 
