@@ -99,5 +99,4 @@ Armazenar dados no banco de dados
 
 Verificar as informações 
 
-Realizar cadastro do time
 
