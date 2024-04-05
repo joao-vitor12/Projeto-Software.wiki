@@ -72,7 +72,7 @@ Mostrar lista filtrada de jogadores
 Mostrar informações estatísticas e analíticas do jogador selecionado
 
 ### Enviar proposta
-Fluxo Principal:
+### Fluxo Principal:
 
 Verificar a situação do jogador
 
@@ -82,7 +82,7 @@ Verificar resposta pela proposta
 
 Alterar dados no sistema
 
-Fluxo Alternativo:
+### Fluxo Alternativo:
 
 Verificar irregularidade na venda
 
@@ -92,7 +92,7 @@ Notificar que a proposta foi recusada
 Solicitar nova proposta
 
 ### Receber proposta
-Fluxo Principal:
+### Fluxo Principal:
 Notificar envio de proposta
 
 Notificar que a proposta foi aceita 
@@ -100,7 +100,7 @@ Notificar que a proposta foi aceita
 Alterar dados no sistema
 
 
-Fluxo Alternativo:
+### Fluxo Alternativo:
 Notificar que a proposta foi recusada
 
 
