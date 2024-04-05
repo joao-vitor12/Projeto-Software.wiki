@@ -118,7 +118,7 @@ Notificar compra
 
 Alterar dados no sistema 
 
-
+Verificar irregularidade na venda
 
 
 
