@@ -103,5 +103,60 @@ Alterar dados no sistema
 ### Fluxo Alternativo:
 Notificar que a proposta foi recusada
 
+## 3. Análise das operações candidatas do modelo To Be, dos fluxos dos casos de uso e definição das operações candidatas a serviço do projeto.
+##  Caso de Uso
+### Cadastrar time
+Informar dados do time e jogadores
+
+Analisar dados
+
+Buscar dados dos jogadores e times
+
+Armazenar dados no banco de dados
+
+Finalizar cadastro
+
+### Colocar jogador a venda
+Selecionar jogador para venda
+
+Requisitar informações da venda
+
+Informar dados da venda
+
+Habilitar jogador para venda
+
+### Analisar Jogador
+Ver jogadores
+
+Mostrar jogadores
+
+Filtrar por característica de jogador
+
+Mostrar jogadores por filtro
+
+Selecionar jogador 
+
+Mostrar informações detalhadas 
+
+Concluir análise
+
+### Negociar Jogador
+Enviar proposta pelo jogador
+ 
+Verificar situação do jogador 
+
+Receber proposta 
+
+Notificar recusa 
+
+Aceitar compra 
+
+Notificar compra
+
+Alterar dados no sistema 
+
+Finalizar processo
+
+
 
 
