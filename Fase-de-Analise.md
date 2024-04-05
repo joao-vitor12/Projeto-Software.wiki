@@ -105,7 +105,7 @@ Mostrar jogadores
 Mostrar jogadores por filtro
 
 Mostrar informações detalhadas
------------
+
 Verificar situação do jogador 
 
 Enviar proposta para time 
@@ -117,7 +117,7 @@ Solicitar nova proposta
 Notificar compra
 
 Alterar dados no sistema 
----------
+
 
 
 
