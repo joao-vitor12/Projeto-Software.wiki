@@ -7,7 +7,7 @@
 | Regras de Negócio: Uma regra de negocio - O time tem que possuir registro na FIFA para a realização do cadastro | 1      |
 | Entidades: Time Contratante / Time Ofertado      | 2      |
 | Tipo de Manipulação: Criar | 2      |
-| Total               |   8  |
+| Total               |   10  |
 
 📒UC ‐ 02 | Colocar Jogador a venda
 | Descrição           | Número |
@@ -16,7 +16,7 @@
 | Regras de Negócio: Uma regra de negocio - O time ofertado precisa ter cadastro no aplicativo  | 1      |
 | Entidades: Time Ofertado      | 1      |
 | Tipo de Manipulação: Criar | 2      |
-| Total               |     |
+| Total               |  7   |
 
 📒UC ‐ 03 | Analisar Jogador
 | Descrição           | Número |
@@ -25,26 +25,26 @@
 | Regras de Negócio: Uma regra de negocio - O time ofertado precisa ter cadastro no aplicativo  | 1      |
 | Entidades: Time Contratante      | 1      |
 | Tipo de Manipulação: Leitura | 1      |
-| Total               |     |
+| Total               |   6  |
 
 📒UC ‐ 04 | Enviar Proposta
 | Descrição           | Número |
 |---------------------|--------|
 | Tipo de Integração: humano  | 3      |
-| Regras de Negócio: Uma regra de negocio - O time contratante deve fazer proposta apenas aos jogadores à venda  | 1      |
+| Regras de Negócio: Duas regra de negocio - O time contratante deve fazer proposta apenas aos jogadores à venda e precisa ter cadastro no aplicativo  | 2      |
 | Entidades: Time Contratante      | 1      |
 | Tipo de Manipulação: Criar  | 2      |
-| Total               |     |
+| Total               |   8  |
 
 
 📒UC ‐ 05 | Receber Proposta
 | Descrição           | Número |
 |---------------------|--------|
 | Tipo de Integração: humano | 3      |
-| Regras de Negócio: Uma regra de negocio - O jogador do time ofertado precisa estar posto a venda  | 1      |
+| Regras de Negócio: Duas regra de negocio - O time ofertado deve ter cadastro no aplicativo e o seu jogador precisa estar posto a venda  | 2      |
 | Entidades: Time Ofertado     | 1      |
 | Tipo de Manipulação: Atualizar  | 3      |
-| Total               |     |
+| Total               |   9  |
 
 2. Calcule o valor dos PUCs usando o valor do DA=23
 
