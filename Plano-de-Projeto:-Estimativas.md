@@ -58,7 +58,7 @@
 
 * Cálculo do esforço = 20 * 25,6 = 512 horas
 
-* Cálculo do prazo = 512/8 = 64 dias
+* Cálculo do prazo = (512/3)/8 = 21,3 dias
 
 * Cálculo do custo = 512 * 70 = $35.840
 
