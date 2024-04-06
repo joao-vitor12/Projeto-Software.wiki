@@ -13,7 +13,7 @@
 | Descrição           | Número |
 |---------------------|--------|
 | Tipo de Integração: humano  | 3      |
-| Regras de Negócio uma regra de negocio: Nenhuma regra de negocio  | 1      |
+| Regras de Negócio: Uma regra de negocio - o time ofertado precisa ter cadastro no aplicativo  | 1      |
 | Entidades: Time Ofertado      | 1      |
 | Tipo de Manipulação: Criar | 2      |
 | Total               |     |
@@ -22,7 +22,7 @@
 | Descrição           | Número |
 |---------------------|--------|
 | Tipo de Integração: humano+ sistema | 3      |
-| Regras de Negócio: Nenhuma regra de negocio  | 1      |
+| Regras de Negócio: Uma regra de negocio - o time ofertado precisa ter cadastro no aplicativo  | 1      |
 | Entidades: Time Contratante      | 1      |
 | Tipo de Manipulação: Leitura | 1      |
 | Total               |     |
