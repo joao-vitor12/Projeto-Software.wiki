@@ -48,15 +48,20 @@
 
 2. Calcule o valor dos PUCs usando o valor do DA=23
 
-* imensão Organizacional (0-6) = 5
+* Cálculo do PNA = 10 + 7 + 6 + 8 + 9 = 40
 
-* Dimensão de infraestrutura de desenvolvimento (0-6) = 3
+* Cálculo do PA = 40 * 1 = 40
 
-* Dimensão da equipe (0-6) = 4
+* Cálculo do PUC = (40 * 23)/36 = 25,6
 
-*  Dimensão da tecnologia (0-6) = 5
+3. Calcule o esforço, prazo e custo do projeto levando em consideração: tamanho da equipe, valor hora de trabalho = $70,00, jornada de trabalho de 8 horas e uma estimativa de 20horas por PUC.
 
-*  Dimensão de processo (0-6) = 3
+* Cálculo do esforço = 20 * 25,6 = 512 horas
 
-*  Dimensão de negócio (0-6) = 4
+* Cálculo do prazo = 512/8 = 64 dias
+
+* Cálculo do custo = 512 * 70 = $35.840
+
+
+
 
