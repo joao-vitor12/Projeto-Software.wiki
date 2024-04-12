@@ -142,7 +142,6 @@ Notificar compra
 
 ## 5. Realize uma análise de gaps identificando quais serviços serão desenvolvidos e quais poderão ser reusados (terceiros)
 ### Análise de GAP:
-| Cenários de reuso para as operações candidatas |
 | Serviço Candidato | Operação Candidata | Cenário de Reuso |
 |---------------------|--------|----------|
 | Time | Alterar dados no sistema | Operação não existente |
