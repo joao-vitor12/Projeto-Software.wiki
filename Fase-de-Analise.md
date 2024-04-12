@@ -132,29 +132,30 @@ Mostrar jogadores por filtro do time - Entidade: time
 Mostrar informações detalhadas - Entidade: time
 
 ### Serviço - Tarefa:
-Cadastrar time
+Requisitar informações da venda - Tarefa: Requisitar
 
-Colocar jogador a venda
+Habilitar jogador para venda - Tarefa: Habilitar
 
-Analisar jogador
+Verificar situação do jogador - Tarefa: Verificar
 
-Enviar proposta
+Enviar proposta para time - Tarefa: Enviar
 
-Receber proposta
+Solicitar nova proposta - Tarefa: Solicitar
 
 ### Serviço - Utilitário:
-Notificar recusa 
+Notificar recusa - Utilitário: Notificar
 
-Notificar compra
+Notificar compra - Utilitário: Notificar
 
 
 ## 5. Realize uma análise de gaps identificando quais serviços serão desenvolvidos e quais poderão ser reusados (terceiros)
 ### Análise de Gap:
 | Serviço Candidato | Operação Candidata | Cenário de Reuso |
 |---------------------|--------|----------|
-| Time Ofertado/Contratante | Cadastrar time | Operação não existente |
-| Time Ofertado | Colocar jogador a venda | Operação não existente |
-| Time Contratante | Analisar jogador | Operação não existente |
-| Time Contratante | Enviar proposta | Operação não existente |
-| Time Ofertado | Receber proposta | Operação não existente |
+| Time | Alterar dados no sistema | Implementar |
+| Time | Mostrar jogadores do time | Implementar |
+| Time | Mostrar jogadores por filtro do time | Implementar |
+| Time | Mostrar informações detalhadas | Implementar |
+
+
 
