@@ -124,15 +124,16 @@ Verificar irregularidade na venda
 
 ### Serviço - Entidade:
 Alterar dados no sistema - Entidade: time 
-Mostrar jogadores - Entidade: time
-Mostrar jogadores por filtro - Entidade: time
+Mostrar jogadores do time - Entidade: time
+Mostrar jogadores por filtro do time - Entidade: time
 Mostrar informações detalhadas - Entidade: time
 
 ### Serviço - Tarefa:
-Enviar proposta para time
-Solicitar nova proposta
-Verificar irregularidade na venda
-
+Cadastrar time
+Colocar jogador a venda
+Analisar jogador
+Enviar proposta
+Receber proposta
 
 ### Serviço - Utilitário:
 Notificar recusa 
