@@ -158,10 +158,14 @@ Notificar compra
 ### Análise de Gap:
 | Serviço Candidato | Operação Candidata | Cenário de Reuso |
 |---------------------|--------|----------|
+| Time | Buscar dados dos jogadores e times | Implementar |
 | Time | Alterar dados no sistema | Implementar |
 | Time | Mostrar jogadores do time | Implementar |
 | Time | Mostrar jogadores por filtro do time | Implementar |
 | Time | Mostrar informações detalhadas | Implementar |
-
-
-
+| Colocar jogador a venda | Requisitar informações da venda  | Implementar |
+| Colocar jogador a venda | Habilitar jogador para venda   | Implementar |
+| Negociar Jogador | Verificar situação do jogador  | Implementar |
+| Negociar Jogador | Enviar proposta para time  | Implementar |
+| Negociar Jogador | Solicitar nova proposta  | Implementar |
+| Analisar Jogador | Analisar dados  | Implementar |
