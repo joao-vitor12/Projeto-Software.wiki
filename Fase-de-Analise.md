@@ -122,7 +122,7 @@ Verificar irregularidade na venda
 
 ## 4. Aplique as técnicas de análise das operações candidatas a serviço e defina os serviços candidatos do projeto: Entidade, Tarefa, Utilitários
 
-### Serviço - Entidade:
+### Serviço - Entidade: Time
 Buscar dados dos jogadores e times
 
 Alterar dados no sistema 
@@ -133,21 +133,25 @@ Mostrar jogadores por filtro do time
 
 Mostrar informações detalhadas
 
-### Serviço - Tarefa:
-Requisitar informações da venda - Tarefa: Requisitar
+### Serviço - Tarefa: Colocar jogador a venda
+Requisitar informações da venda 
 
-Habilitar jogador para venda - Tarefa: Habilitar
+Habilitar jogador para venda 
 
-Verificar situação do jogador - Tarefa: Verificar
+### Serviço - Tarefa: Negociar Jogador
+Verificar situação do jogador
 
-Enviar proposta para time - Tarefa: Enviar
+Enviar proposta para time 
 
-Solicitar nova proposta - Tarefa: Solicitar
+Solicitar nova proposta 
 
-### Serviço - Utilitário:
-Notificar recusa - Utilitário: Notificar
+### Serviço - Tarefa: Analisar Jogador
+Analisar dados
 
-Notificar compra - Utilitário: Notificar
+### Serviço - Utilitário: Notificar
+Notificar recusa 
+
+Notificar compra 
 
 
 ## 5. Realize uma análise de gaps identificando quais serviços serão desenvolvidos e quais poderão ser reusados (terceiros)
