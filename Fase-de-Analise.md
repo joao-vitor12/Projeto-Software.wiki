@@ -123,13 +123,15 @@ Verificar irregularidade na venda
 ## 4. Aplique as técnicas de análise das operações candidatas a serviço e defina os serviços candidatos do projeto: Entidade, Tarefa, Utilitários
 
 ### Serviço - Entidade:
-Alterar dados no sistema - Entidade: time 
+Buscar dados dos jogadores e times
 
-Mostrar jogadores do time - Entidade: time
+Alterar dados no sistema 
 
-Mostrar jogadores por filtro do time - Entidade: time
+Mostrar jogadores do time 
 
-Mostrar informações detalhadas - Entidade: time
+Mostrar jogadores por filtro do time
+
+Mostrar informações detalhadas
 
 ### Serviço - Tarefa:
 Requisitar informações da venda - Tarefa: Requisitar
