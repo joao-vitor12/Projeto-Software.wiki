@@ -169,3 +169,5 @@ Notificar compra
 | Negociar Jogador | Enviar proposta para time  | Implementar |
 | Negociar Jogador | Solicitar nova proposta  | Implementar |
 | Analisar Jogador | Analisar dados  | Implementar |
+| Notificar | Notificar recusa  | Implementar |
+| Notificar | Notificar compra  | Implementar |
