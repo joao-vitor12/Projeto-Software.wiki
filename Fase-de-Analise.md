@@ -149,7 +149,7 @@ Notificar compra
 
 
 ## 5. Realize uma análise de gaps identificando quais serviços serão desenvolvidos e quais poderão ser reusados (terceiros)
-### Análise de GAP:
+### Análise de Gap:
 | Serviço Candidato | Operação Candidata | Cenário de Reuso |
 |---------------------|--------|----------|
 | Time Ofertado/Contratante | Cadastrar time | Operação não existente |
@@ -157,6 +157,4 @@ Notificar compra
 | Time Contratante | Analisar jogador | Operação não existente |
 | Time Contratante | Enviar proposta | Operação não existente |
 | Time Ofertado | Receber proposta | Operação não existente |
-### Gap - Dados:
-### Gap - Protocolo de Comunicação:
-### Gap - Formatação de Dados:
+
