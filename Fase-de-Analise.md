@@ -152,10 +152,11 @@ Notificar compra
 ### Análise de GAP:
 | Serviço Candidato | Operação Candidata | Cenário de Reuso |
 |---------------------|--------|----------|
-| Time | Alterar dados no sistema | Operação não existente |
-| Time | Mostrar jogadores do time | Operação não existente |
-| Time | Mostrar jogadores por filtro do time | Operação não existente |
-| Time | Mostrar informações detalhadas | Operação não existente |
+| Time Ofertado/Contratante | Cadastrar time | Operação não existente |
+| Time Ofertado | Colocar jogador a venda | Operação não existente |
+| Time Contratante | Analisar jogador | Operação não existente |
+| Time Contratante | Enviar proposta | Operação não existente |
+| Time Ofertado | Receber proposta | Operação não existente |
 ### Gap - Dados:
 ### Gap - Protocolo de Comunicação:
 ### Gap - Formatação de Dados:
