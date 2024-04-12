@@ -142,6 +142,10 @@ Notificar compra
 
 ## 5. Realize uma análise de gaps identificando quais serviços serão desenvolvidos e quais poderão ser reusados (terceiros)
 ### Gap - Lógica:
+| Serviço Candidato | Operação Candidata | Cenário de Reuso |
+|---------------------|--------|----------|
+| Time | Alterar dados no sistema | Operação não existente |
+|----- | Alterar dados no sistema | Operação não existente |
 ### Gap - Dados:
 ### Gap - Protocolo de Comunicação:
 ### Gap - Formatação de Dados:
