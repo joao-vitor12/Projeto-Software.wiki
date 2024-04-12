@@ -120,7 +120,27 @@ Alterar dados no sistema
 
 Verificar irregularidade na venda
 
+## 4. Aplique as técnicas de análise das operações candidatas a serviço e defina os serviços candidatos do projeto: Entidade, Tarefa, Utilitários
+
+### Serviço - Entidade:
+Alterar dados no sistema - Entidade: time 
+Mostrar jogadores - Entidade: time
+Mostrar jogadores por filtro - Entidade: time
+Mostrar informações detalhadas - Entidade: time
+
+### Serviço - Tarefa:
+Enviar proposta para time
+Solicitar nova proposta
+Verificar irregularidade na venda
 
 
+### Serviço - Utilitário:
+Notificar recusa 
+Notificar compra
 
 
+## 5. Realize uma análise de gaps identificando quais serviços serão desenvolvidos e quais poderão ser reusados (terceiros)
+### Gap - Lógica:
+### Gap - Dados:
+### Gap - Protocolo de Comunicação:
+### Gap - Formatação de Dados:
