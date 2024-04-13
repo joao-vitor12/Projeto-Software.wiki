@@ -23,4 +23,4 @@
 * O sistema ser invadido por algum malware, e assim, vazando dados sensíveis dos times e contratos. Probabilidade: baixa e Impacto: alto - Média importância
 * O framework utilizado não ser compatível ao API da FIFA - risco de software. Probabilidade: baixa e Impacto: alto - Média importância
 * O servidor MySQL não apresentar capacidade no armazenamento dos dados dos times. Probabilidade: baixa e Impacto: alto - Média importância
-* A equipe apresentar dificuldades para o desenvolvimento com as ferramentas necessárias, como, React para o desenvolvimento do aplicativo e manipulação de dados no MySQL. Probabilidade: alta e Impacto: alto - - Alta importância
+* A equipe apresentar dificuldades para o desenvolvimento com as ferramentas necessárias, como, React para o desenvolvimento do aplicativo e manipulação de dados no MySQL. Probabilidade: alta e Impacto: alto - Alta importância
