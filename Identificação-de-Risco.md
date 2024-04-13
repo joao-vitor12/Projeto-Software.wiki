@@ -28,7 +28,7 @@
 ## Definir ações de mitigação e de contingência de acordo com a lista de riscos priorizados.
 | Risco | Plano de Mitigação | Plano de Contingência |
 |---------------------|--------|---------------|
-|  A FIFA não disponibilizar os dados dos times | Realizar conversar e reuniões com a FIFA para se chegar um acordo sobre a utilização dos seus dados | Extrair os dados de outras fonte de dados referentes a times |
+|  A FIFA não disponibilizar os dados dos times | Realizar conversas e reuniões com a FIFA para se chegar um acordo sobre a utilização dos seus dados | Extrair os dados de outras fonte de dados referentes a times |
 |  Algum membro da equipe não comparecer nos dias de desenvolvimento do projeto | Deixar o membro da equipe sempre ciente da importância de sua presença ao longo do desenvolvimento | Demitir esse membro da equipe e substituir, se necessário por um profissional que atenda aos requisitos |
 | Os times não estarem dispostos a realizarem negociações no aplicativo | Deixar os times sempre a par do funcionamento e importância da utilização do aplicativo para realizar negociações |  |
 | Alta lentidão no processo de extrair e armazenar os dados dos times | Realizar testes de acordo com uma certa quantidade de processamento de dados estipulada  | Mudar para uma ferramenta que atenda a velocidade necessária |
@@ -37,3 +37,10 @@
 | O framework utilizado não ser compatível ao API da FIFA | Escolher um framework que atenda a compatibilidade  | |
 | O servidor MySQL não apresentar capacidade no armazenamento dos dados dos times | Realizar uma limpeza dos dados que não forem utilizados  | |
 | A equipe apresentar dificuldades para o desenvolvimento com as ferramentas necessárias, como, React para o desenvolvimento do aplicativo e manipulação de dados no MySQL | Oferecer cursos de treinamento acerca das ferramentas utilizadas  | Adicionar à equipe, uma pessoa com excelente experiência e conhecimento técnico |
+
+## Monitorar os riscos: associar os riscos às fases de ciclo da orientação a serviços
+| Descrição do Risco | Probabilidade | Impacto | Plano de Ação | Status | 
+|---------------------|--------|---------------|----------|--------------|
+| A FIFA não disponibilizar os dados dos times | Alta | Alto | Mitigação: Realizar conversar e reuniões com a FIFA para se chegar um acordo sobre a utilização dos seus dados. Contingência: Extrair os dados de outras fonte de dados referentes a times   | A Realizar |
+| Algum membro da equipe não comparecer nos dias de desenvolvimento do projeto | Média| Alto | Mitigação: Deixar o membro da equipe sempre ciente da importância de sua presença ao longo do desenvolvimento. Contingência: Demitir esse membro da equipe e substituir, se necessário por um profissional que atenda aos requisitos  | A Realizar |
+ 
