@@ -14,3 +14,7 @@
 * O servidor MySQL não apresentar capacidade no armazenamento dos dados dos times - risco de software
 * A equipe apresentar dificuldades para o desenvolvimento com as ferramentas necessárias - experiência com tecnologia
 
+## Analisar os riscos usando os critérios de probabilidade e impacto; e gerar a lista de riscos priorizados.
+
+
+
