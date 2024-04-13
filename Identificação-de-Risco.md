@@ -27,7 +27,7 @@
 
 ## Definir ações de mitigação e de contingência de acordo com a lista de riscos priorizados.
 | Risco | Plano de Mitigação | Plano de Contingência |
-|---------------------|--------|
+|---------------------|--------|---------------|
 |  A FIFA não disponibilizar os dados dos times | Realizar conversar e reuniões com a FIFA para se chegar um acordo sobre a utilização dos seus dados | Extrair os dados de outras fonte de dados referentes a times |
 |  Algum membro da equipe não comparecer nos dias de desenvolvimento do projeto | Deixar o membro da equipe sempre ciente da importância de sua presença ao longo do desenvolvimento | Demitir esse membro da equipe e substituir, se necessário por um profissional que atenda aos requisitos |
 | Os times não estarem dispostos a realizarem negociações no aplicativo | Deixar os times sempre a par do funcionamento e importância da utilização do aplicativo para realizar negociações |  |
