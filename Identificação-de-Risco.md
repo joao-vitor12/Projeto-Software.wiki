@@ -15,6 +15,8 @@
 * A equipe apresentar dificuldades para o desenvolvimento com as ferramentas necessárias - experiência com tecnologia
 
 ## Analisar os riscos usando os critérios de probabilidade e impacto; e gerar a lista de riscos priorizados.
-
+* A FIFA não disponibilizar os dados dos times. Probabilidade: alta e Impacto: alto
+* Algum membro da equipe não comparecer nos dias de desenvolvimento do projeto. Probabilidade: média e Impacto: alto
+* Os times não estarem dispostos a realizarem negociações no aplicativo. Probabilidade: baixa e Impacto: alto
 
 
