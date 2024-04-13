@@ -24,3 +24,6 @@
 * O framework utilizado não ser compatível ao API da FIFA - risco de software. Probabilidade: baixa e Impacto: alto - Média importância
 * O servidor MySQL não apresentar capacidade no armazenamento dos dados dos times. Probabilidade: baixa e Impacto: alto - Média importância
 * A equipe apresentar dificuldades para o desenvolvimento com as ferramentas necessárias, como, React para o desenvolvimento do aplicativo e manipulação de dados no MySQL. Probabilidade: alta e Impacto: alto - Alta importância
+
+## Definir ações de mitigação e de contingência de acordo com a lista de riscos priorizados.
+
