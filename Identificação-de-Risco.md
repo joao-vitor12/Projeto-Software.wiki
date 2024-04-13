@@ -46,7 +46,6 @@
 | Os times não estarem dispostos a realizarem negociações no aplicativo| Baixa| Alto | Mitigação: Deixar os times sempre a par do funcionamento e importância da utilização do aplicativo para realizar negociações   | A Realizar | Modelagem | 
 | Alta lentidão no processo de extrair e armazenar os dados dos times| Média| Alto | Mitigação: Realizar testes de acordo com uma certa quantidade de processamento de dados estipulada Contingencia: Mudar para uma ferramenta que atenda a velocidade necessária   | A Realizar | Modelagem | 
 | O sistema ser invadido por algum malware, e assim, vazando dados sensíveis dos times e contratos| Baixa| Alto | Mitigação: Adicionar protocolos de segurança para impedir a invasão de malwares    | A Realizar | Desenvolvimento | 
-
 | O framework utilizado não ser compatível ao API da FIFA| Baixa| Alto | Mitigação: Escolher um framework que atenda a compatibilidade    | A Realizar | Desenvolvimento | 
 |O servidor MySQL não apresentar capacidade no armazenamento dos dados dos times| Baixa| Alto | Mitigação: Realizar uma limpeza dos dados que não forem utilizados   | A Realizar | Desenvolvimento | 
 |A equipe apresentar dificuldades para o desenvolvimento com as ferramentas necessárias, como, React para o desenvolvimento do aplicativo e manipulação de dados no MySQL| Alta| Alto | Mitigação: Oferecer cursos de treinamento acerca das ferramentas utilizadas.  Contingência: Adicionar à equipe, uma pessoa com excelente experiência e conhecimento técnico  | A Realizar | Desenvolvimento | 
