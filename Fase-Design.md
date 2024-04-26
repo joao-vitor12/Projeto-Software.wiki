@@ -7,6 +7,26 @@
 | + Mostrar jogadores por filtro do time |
 | + Mostrar informações detalhadas |
 
+| << Serviço Negociar Jogador >> |
+| ---------------- |
+| + Verificar situação do jogador |
+| + Enviar proposta para time |
+| + Solicitar nova proposta |
+
+| << Serviço Colocar jogador a venda >> |
+| ---------------- |
+| + Requisitar informações da venda |
+| + Habilitar jogador para venda |
+
+| << Serviço Analisar Jogador >> |
+| ---------------- |
+| + Analisar dados |
+
+| << Serviço Notificar >> |
+| ---------------- |
+| + Notificar recusa |
+| + Notificar compra |
+
 | << Mensagem >> |  Dados Time  |
 | ------------- | ----------- |
 | - nome |  string |
