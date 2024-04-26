@@ -29,8 +29,8 @@
 
 ### Esquema de mensagens
 
-| << Mensagem Dados Time >>  |
-| ----------------------- |
+| << Mensagem Dados Time >>  |  |
+| ----------------------- |-------|
 | - nome |  string |
 | - numero jogadores |  int |
 | - jogadores |  string |
