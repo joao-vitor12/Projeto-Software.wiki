@@ -5,7 +5,7 @@
 | + Mostrar jogadores do time |
 | + Mostrar jogadores por filtro do time |
 | + Mostrar informações detalhadas |
-
+aaa
 | <<Mensagem>> |  Dados Time  |
 | - nome |  string |
 | - numero jogadores |  int |
