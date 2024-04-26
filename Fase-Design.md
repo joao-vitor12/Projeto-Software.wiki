@@ -47,4 +47,4 @@
 
 | << Mensagem Dados Notificacao >>  |  |
 | ----------------------- |-------|
-| - resposta proposta | boolean |
+| - resposta da proposta | boolean |
