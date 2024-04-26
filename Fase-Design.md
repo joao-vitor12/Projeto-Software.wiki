@@ -35,18 +35,16 @@
 | - numero jogadores |  int |
 | - dados jogadores |  list |
 
-| << Mensagem Dados Negociar >>  |  |
+| << Mensagem Dados Proposta >>  |  |
 | ----------------------- |-------|
-| - situacao jogador |  boolean |
-| - proposta |  string |
+| - valor da proposta |  float |
+| - contrato da proposta |  string |
 
 | << Mensagem Dados Venda >>  |  |
 | ----------------------- |-------|
+| - valor multa da venda |  float |
 | - informacao da venda |  string |
-| - situacao jogador |  boolean |
-| - status venda |  boolean |
 
-| << Mensagem Dados Negociar >>  |  |
+| << Mensagem Dados Notificacao >>  |  |
 | ----------------------- |-------|
-| - situacao jogador |  boolean |
-| - proposta |  string |
+| - resposta proposta | boolean |
