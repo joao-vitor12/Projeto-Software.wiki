@@ -7,7 +7,7 @@
 | + Mostrar jogadores por filtro do time |
 | + Mostrar informações detalhadas |
 
-| <<Mensagem>> |  Dados Time  |
+| << Mensagem >> |  Dados Time  |
 | ------------- | ----------- |
 | - nome |  string |
 | - numero jogadores |  int |
