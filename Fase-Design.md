@@ -53,7 +53,5 @@
 
 | << Serviço Time >> |
 | ---------------- |
-| + Buscar dados dos jogadores e times 
-=> input: nome: String
-<= output: Dados jogadores : list|
+| + Buscar dados dos jogadores e times  => input: nome: String <= output: Dados jogadores : list|
 
