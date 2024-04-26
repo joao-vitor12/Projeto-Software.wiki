@@ -27,6 +27,8 @@
 | + Notificar recusa |
 | + Notificar compra |
 
+### Esquema de mensagens
+
 | << Mensagem >> |  Dados Time  |
 | ------------- | ----------- |
 | - nome |  string |
