@@ -33,11 +33,20 @@
 | ----------------------- |-------|
 | - nome |  string |
 | - numero jogadores |  int |
-| - jogadores |  string |
-| - dados jogadores |  string |
+| - dados jogadores |  list |
+
+| << Mensagem Dados Negociar >>  |  |
+| ----------------------- |-------|
+| - situacao jogador |  boolean |
+| - proposta |  string |
 
 | << Mensagem Dados Venda >>  |  |
 | ----------------------- |-------|
 | - informacao da venda |  string |
 | - situacao jogador |  boolean |
 | - status venda |  boolean |
+
+| << Mensagem Dados Negociar >>  |  |
+| ----------------------- |-------|
+| - situacao jogador |  boolean |
+| - proposta |  string |
