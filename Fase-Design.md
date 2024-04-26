@@ -35,3 +35,8 @@
 | - numero jogadores |  int |
 | - jogadores |  string |
 | - dados jogadores |  string |
+
+| << Mensagem Dados Venda >>  |  |
+| ----------------------- |-------|
+| - informacao |  string |
+| - situacao jogador |  boolean |
