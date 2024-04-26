@@ -40,3 +40,4 @@
 | ----------------------- |-------|
 | - informacao da venda |  string |
 | - situacao jogador |  boolean |
+| - status venda |  boolean |
