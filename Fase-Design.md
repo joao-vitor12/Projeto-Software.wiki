@@ -38,5 +38,5 @@
 
 | << Mensagem Dados Venda >>  |  |
 | ----------------------- |-------|
-| - informacao |  string |
+| - informacao da venda |  string |
 | - situacao jogador |  boolean |
