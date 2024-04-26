@@ -1,5 +1,5 @@
 ## Esquemas de Mensagens dos serviços especificadas
-| <<Serviço Time>> |
+| << Serviço Time >> |
 | ---------------- |
 | + Buscar dados dos jogadores e times |
 | + Alterar dados no sistema |
