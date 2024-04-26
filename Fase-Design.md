@@ -1,5 +1,6 @@
 ## Esquemas de Mensagens dos serviços especificadas
 | <<Serviço Time>> |
+| ---------------- |
 | + Buscar dados dos jogadores e times |
 | + Alterar dados no sistema |
 | + Mostrar jogadores do time |
@@ -7,6 +8,7 @@
 | + Mostrar informações detalhadas |
 aaa
 | <<Mensagem>> |  Dados Time  |
+| ------------- | ----------- |
 | - nome |  string |
 | - numero jogadores |  int |
 | - jogadores |  string |
