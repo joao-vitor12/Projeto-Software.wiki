@@ -3,7 +3,7 @@
 📒UC ‐ 01 | Cadastrar Time
 | Descrição           | Número |
 |---------------------|--------|
-| Tipo de Integração: humano + sistema | 5   |
+| Tipo de Integração: humano + sistema da FIFA | 5   |
 | Regras de Negócio: Uma regra de negocio - O time tem que possuir registro na FIFA para a realização do cadastro | 1      |
 | Entidades: Time Contratante / Time Ofertado      | 2      |
 | Tipo de Manipulação: Criar | 2      |
@@ -14,16 +14,16 @@
 |---------------------|--------|
 | Tipo de Integração: humano  | 3      |
 | Regras de Negócio: Uma regra de negocio - O time ofertado precisa ter cadastro no aplicativo  | 1      |
-| Entidades: Time Ofertado      | 1      |
+| Entidades: Jogador      | 1      |
 | Tipo de Manipulação: Criar | 2      |
 | Total               |  7   |
 
 📒UC ‐ 03 | Analisar Jogador
 | Descrição           | Número |
 |---------------------|--------|
-| Tipo de Integração: humano+ sistema | 3      |
-| Regras de Negócio: Uma regra de negocio - O time ofertado precisa ter cadastro no aplicativo  | 1      |
-| Entidades: Time Contratante      | 1      |
+| Tipo de Integração: humano | 3      |
+| Regras de Negócio: Uma regra de negocio - O jogador precisa fazer parte de um time  | 1      |
+| Entidades: Jogador      | 1      |
 | Tipo de Manipulação: Leitura | 1      |
 | Total               |   6  |
 
@@ -32,7 +32,7 @@
 |---------------------|--------|
 | Tipo de Integração: humano  | 3      |
 | Regras de Negócio: Duas regra de negocio - O time contratante deve fazer proposta apenas aos jogadores à venda e precisa ter cadastro no aplicativo  | 2      |
-| Entidades: Time Contratante      | 1      |
+| Entidades: Proposta      | 1      |
 | Tipo de Manipulação: Criar  | 2      |
 | Total               |   8  |
 
@@ -42,7 +42,7 @@
 |---------------------|--------|
 | Tipo de Integração: humano | 3      |
 | Regras de Negócio: Duas regra de negocio - O time ofertado deve ter cadastro no aplicativo e o seu jogador precisa estar posto a venda  | 2      |
-| Entidades: Time Ofertado     | 1      |
+| Entidades: Proposta     | 1      |
 | Tipo de Manipulação: Atualizar  | 3      |
 | Total               |   9  |
 
