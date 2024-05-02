@@ -45,6 +45,11 @@
 | - valor multa da venda |  float |
 | - informacao da venda |  string |
 
+| << Mensagem Analise Jogador >>  |  |
+| ----------------------- |-------|
+| - nome time | String |
+| - dados estatisticos|  List|
+
 | << Mensagem Dados Notificacao >>  |  |
 | ----------------------- |-------|
 | - resposta da proposta | boolean |
@@ -54,4 +59,25 @@
 | << Serviço Time >> |
 | ---------------- |
 | + Buscar dados dos jogadores e times  => input: nome: String <= output: Dados jogadores : list|
+
+| << Serviço Dados Proposta >> |
+| ---------------- |
+| + Enviar Proposta para para Time Contratante  => input: valor da proposta: Float <= output: contrato proposta : String|
+
+| << Serviço Dados Venda >> |
+| ---------------- |
+| + Colocar Jogador a venda => input: valor da multa: Float <= output: informaçao venda : String|
+
+| << Serviço Analise >> |
+| ---------------- |
+| + Analisar jogadores de time  => input: nome time: String <= output: dados estatisticos : List|
+
+| << Serviço Notificação >> |
+| ---------------- |
+| + Notificar aceitação ou rejeição de venda => input: proposta: String <= output: resposta da proposta  : Bool|
+
+
+
+
+
 
