@@ -20,7 +20,7 @@
 
 | << Serviço Analisar Jogador >> |
 | ---------------- |
-| + Analisar dados |
+| + Analisar dados dos jogadores |
 
 | << Serviço Notificar >> |
 | ---------------- |
@@ -76,8 +76,27 @@
 | ---------------- |
 | + Notificar aceitação ou rejeição de venda => input: proposta: String <= output: resposta da proposta  : Bool|
 
-
-
-
+### Políticas e SLA's das Operações dos Serviços
+### Serviço Time
+* Navegação rápida entre as páginas
+* Integração com o API da FIFA
+* O serviço deve ser disponível o dia todo
+### Serviço Negociar Jogador
+* Alta resposta para envio e recebimento da proposta
+* Não ocorre a perda de dados ao longo do envio e resposta da proposta
+* Acesso restrito apenas as entidades envolvidas na negociação
+* Pode ocorrer o envio de proposta em qualquer momento do dia
+### Serviço Colocar jogador a venda
+* Sistema sempre disponível para colocar jogador a venda
+* Alta velocidade na mudança do status do jogador, ou seja, passará a ser um jogador a venda
+* Os dados da venda colocado pelo time não sofrem influências externas, pois são protegidos e criptografados
+### Serviço Analisar Jogador
+* O tempo todo de disponibilidade para visualização dos dados dos jogadores
+* Os dados sensíveis dos jogadores não são mostrados para visualização
+* Resposta rápida para a amostragem de dados dos jogadores de acordo com os filtros selecionados
+### Serviço Notificar
+* Envio instantâneo das notificações de proposta aceita ou recusada
+* Confirmação do time de notificação recebida
+* O sistema responde rápido para o envio das notificações após a resposta de um time por uma proposta
 
 
