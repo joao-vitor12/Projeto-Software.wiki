@@ -49,9 +49,12 @@
 | - nome time | String |
 | - dados estatisticos|  List|
 
-| << Mensagem Dados Notificacao >>  |  
+| << Mensagem Dados Notificacao >>  | | 
 | ----------------------- |-------|
 | - resposta da proposta | boolean |
+
+
+
 
 ### Interfaces dos Serviços
 
