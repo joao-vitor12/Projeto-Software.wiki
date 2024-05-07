@@ -2,8 +2,7 @@
 | << Serviço Time >> |
 | ---------------- |
 | + Buscar dados dos jogadores e times |
-| + Alterar dados no sistema |
-| + Mostrar jogadores do time |
+| + Alterar dados no sistema dos jogares |
 | + Mostrar jogadores por filtro do time |
 | + Mostrar informações detalhadas |
 
@@ -24,8 +23,8 @@
 
 | << Serviço Notificar >> |
 | ---------------- |
-| + Notificar recusa |
-| + Notificar compra |
+| + Notificar aceitação ou recusa |
+
 
 ### Esquema de mensagens
 
@@ -50,7 +49,7 @@
 | - nome time | String |
 | - dados estatisticos|  List|
 
-| << Mensagem Dados Notificacao >>  |  |
+| << Mensagem Dados Notificacao >>  |  
 | ----------------------- |-------|
 | - resposta da proposta | boolean |
 
@@ -60,21 +59,56 @@
 | ---------------- |
 | + Buscar dados dos jogadores e times  => input: nome: String <= output: Dados jogadores : list|
 
-| << Serviço Dados Proposta >> |
+| << Serviço Time >> |
 | ---------------- |
-| + Enviar Proposta para para Time Contratante  => input: valor da proposta: Float <= output: contrato proposta : String|
+| + Alterar dados no sistema dos jogadores => input: nome jogador: String <= output: Dados jogadores : list|
 
-| << Serviço Dados Venda >> |
+| << Serviço Time >> |
 | ---------------- |
-| + Colocar Jogador a venda => input: valor da multa: Float <= output: informaçao venda : String|
+| + Mostrar jogadores por filtro do time  => input: nome time : String <= output: Dados jogadores : list|
 
-| << Serviço Analise >> |
+| << Serviço Time >> |
 | ---------------- |
-| + Analisar jogadores de time  => input: nome time: String <= output: dados estatisticos : List|
+|  + Notificar aceitação ou recusa => input: nome jogador : String <= output: Dados jogadores : list|
 
-| << Serviço Notificação >> |
+
+
+
+
+| << Serviço Negociar Jogador >> |
 | ---------------- |
-| + Notificar aceitação ou rejeição de venda => input: proposta: String <= output: resposta da proposta  : Bool|
+| + Verificar situação do jogador => input: nome jogador: String <= output: situação: Bool|
+
+
+| << Serviço Negociar Jogador >> |
+| ---------------- |
+|  + Enviar proposta para time => input: nome jogador: String <= output: Proposta: String|
+
+
+| << Serviço Negociar Jogador >> |
+| ---------------- |
+|   + Solicitar nova propostas => input: nome jogador: String <= output: Proposta: String|
+
+
+| << Serviço Colocar jogador a venda >> |
+| ---------------- |
+|   + Requisitar informações da venda => input: multa: Float <= output: Contrado: String|
+
+| << Serviço Colocar jogador a venda >> |
+| ---------------- |
+|   + Habilitar jogador para venda => input: Contrato: String <= output: Status: Bool|
+
+|<< Serviço Analisar Jogador >> |
+| ---------------- |
+| + Analisar dados dos jogadores | => input:  nome time : String <= output: dados analiticos: String|
+
+
+| << Mensagem Dados Notificacao >> |
+| ---------------- |
+| + Analisar dados dos jogadores | => input:Resposta : String <= output: Notificação: Bool|
+
+
+
 
 ### Políticas e SLA's das Operações dos Serviços
 ### Serviço Time
