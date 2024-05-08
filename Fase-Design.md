@@ -2,9 +2,8 @@
 | << Serviço Time >> |
 | ---------------- |
 | + Buscar dados dos jogadores e times |
-| + Alterar dados no sistema dos jogares |
 | + Mostrar jogadores por filtro do time |
-| + Mostrar informações detalhadas |
+| + Mostrar informações detalhadas do jogador |
 
 | << Serviço Negociar Jogador >> |
 | ---------------- |
@@ -60,19 +59,15 @@
 
 | << Serviço Time >> |
 | ---------------- |
-| + Buscar dados dos jogadores e times  => input: nome: String <= output: Dados jogadores : list|
+| + Buscar dados dos jogadores e times  => input: informacao time: String <= output: dados jogadores : list|
 
 | << Serviço Time >> |
 | ---------------- |
-| + Alterar dados no sistema dos jogadores => input: nome jogador: String <= output: Dados jogadores : list|
+| + Mostrar jogadores por filtro do time  => input: filtro time : String <= output: dados jogadores : list|
 
 | << Serviço Time >> |
 | ---------------- |
-| + Mostrar jogadores por filtro do time  => input: nome time : String <= output: Dados jogadores : list|
-
-| << Serviço Time >> |
-| ---------------- |
-|  + Notificar aceitação ou recusa => input: nome jogador : String <= output: Dados jogadores : list|
+|  + Mostrar informações detalhadas do jogador => input: escolha jogador : String <= output: informacao detalhada jogador : list|
 
 
 
@@ -80,35 +75,38 @@
 
 | << Serviço Negociar Jogador >> |
 | ---------------- |
-| + Verificar situação do jogador => input: nome jogador: String <= output: situação: Bool|
+| + Verificar situação do jogador => input: nome jogador: String <= output: situação do jogador: Bool|
 
 
 | << Serviço Negociar Jogador >> |
 | ---------------- |
-|  + Enviar proposta para time => input: nome jogador: String <= output: Proposta: String|
+|  + Enviar proposta para time => input: proposta: String <= output: resposta: String|
 
 
 | << Serviço Negociar Jogador >> |
 | ---------------- |
-|   + Solicitar nova propostas => input: nome jogador: String <= output: Proposta: String|
+|   + Solicitar nova propostas => input: proposta: String <= output: resposta: String|
 
 
 | << Serviço Colocar jogador a venda >> |
 | ---------------- |
-|   + Requisitar informações da venda => input: multa: Float <= output: Contrado: String|
+|   + Requisitar informações da venda => input: nome jogador: String <= output: informaçao venda: String|
 
 | << Serviço Colocar jogador a venda >> |
 | ---------------- |
-|   + Habilitar jogador para venda => input: Contrato: String <= output: Status: Bool|
+|   + Habilitar jogador para venda => input: informaçao venda: String <= output: jogador a venda: Bool|
+
+
 
 |<< Serviço Analisar Jogador >> |
 | ---------------- |
-| + Analisar dados dos jogadores | => input:  nome time : String <= output: dados analiticos: String|
+| + Analisar dados dos jogadores | => input:  nome jogadores String <= output: dados analiticos dos jogadores: String|
+
 
 
 | << Mensagem Dados Notificacao >> |
 | ---------------- |
-| + Analisar dados dos jogadores | => input:Resposta : String <= output: Notificação: Bool|
+| + Notificar aceitação ou recusa | => input: resposta : String <= output: notificação: Bool|
 
 
 
