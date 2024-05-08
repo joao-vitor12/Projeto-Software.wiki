@@ -100,13 +100,13 @@
 
 |<< Serviço Analisar Jogador >> |
 | ---------------- |
-| + Analisar dados dos jogadores | => input:  nome jogadores String <= output: dados analiticos dos jogadores: String|
+| + Analisar dados dos jogadores => input:  nome jogadores String <= output: dados analiticos dos jogadores: String|
 
 
 
 | << Mensagem Dados Notificacao >> |
 | ---------------- |
-| + Notificar aceitação ou recusa | => input: resposta : String <= output: notificação: Bool|
+| + Notificar aceitação ou recusa => input: resposta : String <= output: notificação: Bool|
 
 
 
