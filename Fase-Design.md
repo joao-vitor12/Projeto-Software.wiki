@@ -113,25 +113,21 @@
 
 ### Políticas e SLA's das Operações dos Serviços
 ### Serviço Time
-* Navegação rápida entre as páginas
+* Implementar algoritmo otimizado que garante fluidez do sistema 
 * Integração com o API da FIFA
-* O serviço deve ser disponível o dia todo
+* O serviço deve estar disponível 24h/7 dias da semana
 ### Serviço Negociar Jogador
-* Alta resposta para envio e recebimento da proposta
+* Desenvolvimento de software com tempo de 2 segundos para envio e recebimento de proposta
 * Não ocorre a perda de dados ao longo do envio e resposta da proposta
-* Acesso restrito apenas as entidades envolvidas na negociação
-* Pode ocorrer o envio de proposta em qualquer momento do dia
+* O sistema deve garantir o envio de proposta 24/7
 ### Serviço Colocar jogador a venda
 * Sistema sempre disponível para colocar jogador a venda
-* Alta velocidade na mudança do status do jogador, ou seja, passará a ser um jogador a venda
-* Os dados da venda colocado pelo time não sofrem influências externas, pois são protegidos e criptografados
+* Os dados da venda são protegidos e criptografados
 ### Serviço Analisar Jogador
-* O tempo todo de disponibilidade para visualização dos dados dos jogadores
+* Disponibilidade de 24h por dia para visualização dos dados dos jogadores
 * Os dados sensíveis dos jogadores não são mostrados para visualização
-* Resposta rápida para a amostragem de dados dos jogadores de acordo com os filtros selecionados
+* Tempo de 1 segundo para mostrar dados dos jogadores de acordo com os filtros selecionados
 ### Serviço Notificar
-* Envio instantâneo das notificações de proposta aceita ou recusada
-* Confirmação do time de notificação recebida
-* O sistema responde rápido para o envio das notificações após a resposta de um time por uma proposta
+* Envio de até 10 segundos das notificações de proposta aceita ou recusada
 
 
