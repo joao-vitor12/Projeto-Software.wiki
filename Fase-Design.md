@@ -133,9 +133,21 @@
 
 ### Diagrama UML
 ![image](https://github.com/joao-vitor12/Projeto-Software/assets/159142470/5ade4b9b-af08-432c-a46a-73c8469898a2)
+
+***
+
 ![image](https://github.com/joao-vitor12/Projeto-Software/assets/159142470/0c385b6c-143c-44cd-8fa0-a143b145d577)
+
+***
+
 ![image](https://github.com/joao-vitor12/Projeto-Software/assets/159142470/efaa70ab-b68e-44e8-aba5-17594e7a6e64)
+
+***
+
 ![image](https://github.com/joao-vitor12/Projeto-Software/assets/159142470/62367407-32a6-4e10-8ee0-1b63d69dfdd4)
+
+***
+
 ![image](https://github.com/joao-vitor12/Projeto-Software/assets/159142470/a0cfd806-b4d5-47d4-8a44-b0233fd15bfd)
 
 
