@@ -13,7 +13,7 @@
 
 2. Notificar a equipe de DEV caso a porcentagem de dados inconsistentes disponíveis para análise seja no mínimo 2%. 
 
-3. Notificar a equipe de desenvolvedores com mensagem de alerta caso o número de informações sigilosas mostradas para o usuário seja acima de 0
+3. Notificar a equipe de desenvolvedores com mensagem de alerta caso o número de informações sigilosas mostradas para o usuário seja acima de 0.
 
 ### Especificação de possível incidência
 1. Um congestionamento de usuários uma vez que o sistema terá um acúmulo de requisições por conta da demora do acesso as informações.
