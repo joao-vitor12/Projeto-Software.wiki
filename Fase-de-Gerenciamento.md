@@ -23,6 +23,19 @@
 3. Falta de confiabilidade do sistema pelo fato de mostrar dados sensíveis.
 
 ### Especificação de ações corretivas
-1. 
+1. Realizar uma otimização do sistema para evitar gargalos.
+
+2. Reprocessamento dos dados e verificar a consistência dos dados.
+
+3. Verificar se os dados sensíveis estão privados, e caso ocorra vazamento de dados sensíveis, realizar a ocultação ou remoção dessas informações.
+
+## 4 métricas de negócio - identificação do sucesso do projeto orientado a serviço.
+1. Quantidade de propostas enviadas por um time contratante ser em média 10 por mês 
+
+2. Quantidade de jogadores postos a venda ser de no mínimo 50 por mês
+
+3. Quantidade de times cadastrados no aplicativo ser acima de 60
+
+4. Número de jogadores negociados maior que 5 por mês
  
 
