@@ -16,6 +16,13 @@
 3. Notificar a equipe de desenvolvedores com mensagem de alerta caso o número de informações sigilosas mostradas para o usuário seja acima de 0
 
 ### Especificação de possível incidência
-1.Um congestionamento na comunicação com o banco de dados pode tornar outros serviços que o utilizam indisponíveis. 
+1. Um congestionamento de usuários uma vez que o sistema terá um acúmulo de requisições por conta da demora do acesso as informações.
+
+2. Problema na análise dos jogadores, já que o sistema apresenta informações inconsistentes.
+
+3. Falta de confiabilidade do sistema pelo fato de mostrar dados sensíveis.
+
+### Especificação de ações corretivas
+1. 
  
 
