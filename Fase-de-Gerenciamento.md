@@ -1,4 +1,21 @@
 ## Serviço tarefa para gerenciamento
-* Colocar jogador a venda
+* Analisar jogador
 
 ## 3 métricas para garantir o funcionamento serviço
+1. Tempo médio para mostrar dados dos jogadores: tempo que a operação utiliza para mostrar as informações dos jogadores de acordo com a busca do usuário.
+
+2. Porcentagem de dados consistentes com as informações do banco de dados: Porcentagem de dados dos jogadores que esta operação disponibiliza a partir do uso de banco de dados
+
+3. Número de dados sigilosos dos jogadores mostrados para visualização: quantidade de dados sigilosos disponíveis para serem analisados pelos usuários
+
+### Alerta para a equipe de DEVOPS de acordo com cada métrica
+1. Enviar uma mensagem para a equipe de suporte caso o tempo de mostrar os dados ultrapasse 1 segundo em mais de uma ocasião em um intervalo de 10 minutos.
+
+2. Notificar a equipe de DEV caso a porcentagem de dados inconsistentes disponíveis para análise seja no mínimo 2%. 
+
+3. Notificar a equipe de desenvolvedores com mensagem de alerta caso o número de informações sigilosas mostradas para o usuário seja acima de 0
+
+### Especificação de possível incidência
+1.Um congestionamento na comunicação com o banco de dados pode tornar outros serviços que o utilizam indisponíveis. 
+ 
+
